@@ -29,11 +29,11 @@ I will also accept that unexpected technical problems may occur during GitHub Pa
 
 Risk Score: 4 x 3 = 12 indicates a high-priority risk score that could significantly affect the project. But using the proper tame methods it should be addressed early through mitigation steps to reduce the chance of delays or problems.
 
-### My Simple Work Breakdown Structure (WBS) 
-Task, Description, and Timeline
-Days 1-2 Planning: Define project goals and scope
-Days 3 Design: Choose colors, layout, and content
-Days 4-7 Development: Build the Home and About pages
-Day 8 Testing: Check links, layout, and website functionality
-Day 9 Documentation: Complete README and project documents
-Day 10 Final Review: Make final changes and publish website
+## My Simple Work Breakdown Structure (WBS) 
+#### Task, Description, and Timeline
+- Days 1-2 Planning: Define project goals and scope
+- Days 3 Design: Choose colors, layout, and content
+- Days 4-7 Development: Build the Home and About pages
+- Day 8 Testing: Check links, layout, and website functionality
+- Day 9 Documentation: Complete README and project documents
+- Day 10 Final Review: Make final changes and publish website
