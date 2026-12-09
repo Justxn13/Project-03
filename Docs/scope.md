@@ -45,6 +45,10 @@ By the end of the project:
 - Cybersecurity services will be clearly explained.
 - Basic client information protection and authorization procedures will be documented.
 - The project sponsor will review and approve all final deliverables. 
+- index.html and about.html files for the website structure
+- A style.css file linked to both html files showcasing my website style and design
+- A README.md file
+- A Docs/ folder housing the scope.md, plan.md, and retrospective.md
 
 ## 6. Priorities (Time, Quality, and Budget)
 
@@ -61,8 +65,20 @@ The following activities are outside the scope of this project:
 - Developing any cybersecurity software or mobile applications.
 - Providing 24/7 security monitoring or ongoing technical support.
 - Guaranteeing that clients will never experience a cyberattack.
+- No databases or storage of customer data
+- No user accounts, logins, or registration
+- No javascript or detailed interactive features
+- Only an index.html and about.html page
 
 ## 8. Acceptance Criteria
+
+- Both index.html and about.html load successfully on GitHub Pages.
+- The Home page links to the About page.
+- Both pages use the shared external style.css stylesheet.
+- The website displays the same green, black, and white color palette across both pages.
+- All required project documentation is included in the GitHub repository.
+- The published website URL and Docs/ URL are included in the repository README.
+
 
 The project will be considered successful when all deliverables are met and signed off by the **project sponsor.**
 
