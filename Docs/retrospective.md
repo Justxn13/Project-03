@@ -9,7 +9,7 @@ The SecurePath Technologies project involved creating a two-page website for my 
 
 One thing that went well was keeping the project organized by breaking it into smaller tasks. Creating a simple Work Breakdown Structure (WBS) helped me understand what needed to be completed and when. Using HTML and CSS also allowed me to build a website that was organized, easy to navigate, and consistent across both pages.
 
-Another positive part of the project was keeping the website focused on its original purpose as requested by my instructer. By limiting the website to two pages, I was able to avoid adding unnecessary features and stay within the project scope.
+Another positive part of the project was keeping the website focused on its original purpose as requested by my instructor. By limiting the website to two pages, I was able to avoid adding unnecessary features and stay within the project scope.
 
 ## What Did Not Go Well
 
