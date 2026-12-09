@@ -13,8 +13,7 @@ The purpose of this project is to create a professional online presence for Secu
 
 ## Website
 
-**Live Website:** [SecurePath Technologies](https://Justxn13.github.io/SecurePath-Technologies/)
+**Live Website:** [SecurePath Technologies](https://justxn13.github.io/Project-03/)
 
 **Website Pages:**
-- [Home Page](index.html)
-- [About Us](about.html)
+- [Docs/ Folder](https://github.com/Justxn13/Project-03/tree/main/Docs)
